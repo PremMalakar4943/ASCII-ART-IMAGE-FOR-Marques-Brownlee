@@ -37,3 +37,17 @@ You only need Python installed on your machine.
 Run the script directly from your terminal:
 ```bash
 python ascii_art.py
+
+💻 How It Works
+The code uses a nested loop structure to draw the image line by line:
+
+The Grid: A loop iterates through the Height (Y-axis), and an inner loop iterates through the Width (X-axis).
+
+Coordinate Logic: For every position, the script checks specific conditions:
+
+Python
+
+# Example Logic
+if row == 0:
+    if 18 <= column <= 25: char = "@" # Draw hair at the top center
+String Concatenation: It builds the row string using line += char and prints it once the row is complete.
